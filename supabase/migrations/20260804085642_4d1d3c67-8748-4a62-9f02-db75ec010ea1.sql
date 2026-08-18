@@ -1,0 +1,1 @@
+DROP INDEX IF EXISTS public.profiles_facility_name_unique;
